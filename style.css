@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:#f8f6f2;color:#171717;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.navbar{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;background:#f8f6f2;position:sticky;top:0;z-index:20;border-bottom:1px solid #e7e1d8}
+.logo{font-size:25px;font-weight:700;letter-spacing:3px}.logo span{color:#a4774d}
+nav{display:flex;gap:30px;font-size:14px}nav a:hover{color:#a4774d}
+.nav-wa{border:1px solid #171717;padding:10px 17px;border-radius:30px;font-size:13px;font-weight:600}
+.hero{min-height:calc(100vh - 76px);padding:70px 7%;display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.eyebrow{font-size:11px;letter-spacing:3px;font-weight:700;color:#a4774d;margin-bottom:14px}
+h1,h2{font-family:'Playfair Display',serif;font-weight:600;line-height:1.05}
+h1{font-size:clamp(55px,7vw,95px)}h1 span{color:#a4774d;font-style:italic}
+.hero-desc{max-width:560px;color:#666;margin:28px 0;font-size:16px}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 24px;border-radius:3px;font-weight:700;font-size:13px}
+.primary{background:#171717;color:#fff}.primary:hover{background:#a4774d}
+.outline{border:1px solid #171717}.outline:hover{background:#171717;color:#fff}
+.hero-card{height:510px;background:linear-gradient(145deg,#d8c5af,#94745b);display:flex;align-items:center;justify-content:center;flex-direction:column;color:white;box-shadow:20px 20px 0 #e6ddd2}
+.fashion-shape{font-family:'Playfair Display',serif;font-size:68px;letter-spacing:5px;text-shadow:0 8px 25px #57433266}
+.hero-card p{letter-spacing:4px;font-size:11px;margin-top:12px}
+.section{padding:100px 7%}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:40px}.section-head h2,.about h2,.cta h2{font-size:52px}.section-head>p{color:#777}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.product{background:#fff}.product-img{height:390px;display:flex;justify-content:flex-end;padding:18px}
+.product-img span{background:#171717;color:#fff;font-size:10px;letter-spacing:1px;padding:7px 10px;height:max-content}
+.img1{background:linear-gradient(145deg,#d8c6b7,#927b6b)}.img2{background:linear-gradient(145deg,#aeb3ae,#4f5752)}.img3{background:linear-gradient(145deg,#d7c3c7,#8c6c73)}
+.product-info{padding:24px}.product-info small{font-size:10px;letter-spacing:2px;color:#999}.product-info h3{font-family:'Playfair Display',serif;font-size:25px;margin:5px 0}.product-info p{font-size:13px;color:#777;margin-bottom:15px}.product-info strong{display:block;font-size:17px;margin-bottom:18px}.product-info a{font-size:12px;font-weight:700;color:#a4774d}
+.about{padding:90px 7%;background:#e9e1d7;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.about h2{max-width:500px}.about>p{color:#5f5a54;max-width:570px}
+.cta{text-align:center;padding:110px 7%;background:#171717;color:#fff}.cta h2{font-size:55px;max-width:700px;margin:0 auto 30px}.cta .eyebrow{color:#c49a72}
+footer{padding:55px 7% 25px;display:grid;grid-template-columns:1fr 1fr;gap:35px;background:#111;color:#ddd}footer .logo{color:#fff}footer p{color:#888;font-size:13px;margin-top:10px}.contact{display:flex;flex-direction:column;gap:10px;justify-self:end;text-align:right;font-size:13px}.contact a:hover{color:#c49a72}.copyright{grid-column:1/-1;border-top:1px solid #333;padding-top:20px}
+
+@media(max-width:800px){
+  nav{display:none}.navbar{padding:0 5%}.nav-wa{padding:8px 12px}
+  .hero{grid-template-columns:1fr;padding:55px 5%;gap:45px}.hero-card{height:350px}.fashion-shape{font-size:45px}
+  .section{padding:70px 5%}.section-head{display:block}.section-head>p{margin-top:12px}.section-head h2,.about h2{font-size:42px}
+  .products{grid-template-columns:1fr}.product-img{height:350px}
+  .about{grid-template-columns:1fr;padding:70px 5%;gap:30px}.cta{padding:80px 5%}.cta h2{font-size:42px}
+  footer{grid-template-columns:1fr;padding:45px 5%}.contact{justify-self:start;text-align:left}
+}
